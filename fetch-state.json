@@ -1,14 +1,14 @@
 {
     "schema": 1,
-    "last_attempt_at": 1798220872,
-    "last_attempt_iso": "2026-12-25T17:47:52+00:00",
+    "last_attempt_at": 1798254197,
+    "last_attempt_iso": "2026-12-26T03:03:17+00:00",
     "last_success_at": 1798220879,
     "last_success_iso": "2026-12-25T17:47:59+00:00",
-    "last_status": "ok",
-    "last_http_status": 200,
+    "last_status": "in_progress",
+    "last_http_status": 0,
     "pack_version": "2026.12.25.1747",
-    "next_allowed_at": 1798242472,
-    "next_allowed_iso": "2026-12-25T23:47:52+00:00",
+    "next_allowed_at": 1798275797,
+    "next_allowed_iso": "2026-12-26T09:03:17+00:00",
     "rate_limited_until": 0,
     "rate_limited_until_iso": null
 }
